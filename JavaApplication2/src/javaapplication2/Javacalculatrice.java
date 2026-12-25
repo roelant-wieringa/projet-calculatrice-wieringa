@@ -40,7 +40,15 @@ public class Javacalculatrice {
                 if (b == 0) {
                     System.out.println("Erreur : division par zéro impossible.");
                 } else {
+                    System.out.println("Résultat : " + (a / b));
+                }
+                break;
+            default:
+                System.out.println("Erreur : opération inconnue.");
         }
-    
+
+        scanner.close();
     }
-}
+                }
+       
+   
