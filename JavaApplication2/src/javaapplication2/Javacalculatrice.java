@@ -23,7 +23,18 @@ public class Javacalculatrice {
         char operation = scanner.next().charAt(0);
 
         System.out.print("Deuxième nombre : ");
-        double b = scanner.nextDouble();// TODO code application logic here
+        double b = scanner.nextDouble();
+
+        switch (operation) {
+            case '+':
+                System.out.println("Résultat : " + (a + b));
+                break;
+            case '-':
+                System.out.println("Résultat : " + (a - b));
+                break;
+            case '*':
+                System.out.println("Résultat : " + (a * b));
+                break;
     }
     
 }
