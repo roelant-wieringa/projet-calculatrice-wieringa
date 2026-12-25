@@ -35,6 +35,12 @@ public class Javacalculatrice {
             case '*':
                 System.out.println("Résultat : " + (a * b));
                 break;
-    }
+                
+                case '/':
+                if (b == 0) {
+                    System.out.println("Erreur : division par zéro impossible.");
+                } else {
+        }
     
+    }
 }
